@@ -1,4 +1,4 @@
-## Hi there 👋
+Meu nome é Rayca de Sousa, tenho 17 anos e sou natural de Fortaleza (CE). Estou realizando curso de Desenvolvimento de Sistemas no SENAI.💻
 
 <!--
 **raycasousaa/raycasousaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
